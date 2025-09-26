@@ -1,0 +1,63 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1a1a2e; /* Dark background for the page itself */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #2a2a4e; /* Slightly lighter container background */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #00c6ff; /* Techy blue title */
+    font-weight: 300;
+}
+
+canvas {
+    display: block; /* Prevents extra space below */
+    margin: 0 auto 20px auto; /* Center canvas and add space below */
+    max-width: 100%; /* Make canvas responsive */
+    height: auto; /* Maintain aspect ratio */
+    border: 1px solid #4a4a6e; /* Subtle border */
+    border-radius: 5px;
+    background-color: #000; /* Initial canvas background */
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Space between buttons */
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #00c6ff, #0072ff); /* Techy gradient button */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 114, 255, 0.3);
+}
+
+button:hover {
+    opacity: 0.9;
+    box-shadow: 0 4px 10px rgba(0, 114, 255, 0.5);
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+button:active {
+    transform: translateY(0); /* Press down effect */
+    box-shadow: 0 1px 3px rgba(0, 114, 255, 0.2);
+}
